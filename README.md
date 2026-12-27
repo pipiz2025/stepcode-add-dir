@@ -27,7 +27,7 @@ Step Code 的会话只有一个当前工作目录，也就是系统提示里的 
 
 ### 方式一：导入 ZIP（推荐）
 
-1. 在本仓库的 Releases 页下载 `add-dir-0.1.0.zip`。
+1. 下载安装包：<https://github.com/pipiz2025/add-dir/releases/download/v0.1.0/add-dir-0.1.0.zip>
 2. 打开 Step Code，进入 **Plugins → New → Import plugin**。
 3. 选择下载好的 ZIP，确认安装。
 
