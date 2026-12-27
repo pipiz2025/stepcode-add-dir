@@ -1,0 +1,16 @@
+{
+  "id": "add-dir",
+  "name": "Add Dir",
+  "description": "Agent-facing add-dir for Step Code: keep a per-workspace registry of extra directories (e.g. a second module) so one session can read, search, and edit files across multiple folders via absolute paths, with add/list/remove/search tools, a skill and a /add-dir command.",
+  "version": "0.1.0",
+  "skills": ["skills"],
+  "commands": ["commands"],
+  "mcpServers": {
+    "adddir": {
+      "command": "node",
+      "args": ["mcp/server.mjs"],
+      "cwd": ".",
+      "alwaysLoad": true
+    }
+  }
+}
